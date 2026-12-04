@@ -1,16 +1,39 @@
-# React + Vite
+# Saba Mehreen | Frontend Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio website! 👋
 
-Currently, two official plugins are available:
+I'm **Saba Mehreen**, a BS Software Engineering student and aspiring Frontend Developer. I enjoy building responsive and user-friendly websites.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Website
 
-## React Compiler
+[Visit My Portfolio](https://saba-mehreen-portfolio.netlify.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 Technologies Used
 
-## Expanding the Oxlint configuration
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Bootstrap
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Projects
+
+- **ToDo App** – A task management application.
+- **Calculator** – A simple calculator.
+- **Portfolio Website** – My personal portfolio built with React.
+
+## 📚 Currently Learning
+
+- Node.js
+- Express.js
+- Backend Development
+
+## 📬 Contact
+
+- **Email:** browneyessaffi@gmail.com
+- **GitHub:** [MehreenChaudhry](https://github.com/MehreenChaudhry)
+
+---
+
+Thank you for visiting my repository! ❤️
